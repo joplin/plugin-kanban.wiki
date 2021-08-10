@@ -2,6 +2,8 @@
 
 This a plugin for the note taking app [Joplin](https://joplinapp.org/), which adds a flexible kanban board view for your notes, to help you organize your tasks.
 
+![screenshot](images/kanban_screenshot.png)
+
 ## Installation
 
 In Joplin, go to Tools > Options, then on the left select Plugins, search for "kanban" and click install. You can read more about Joplin plugins [here](https://joplinapp.org/plugins/).
